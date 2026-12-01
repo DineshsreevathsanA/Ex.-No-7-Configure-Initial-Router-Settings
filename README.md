@@ -18,7 +18,8 @@ ________________________________________<br>
 # Network Topology Diagram
 
 
-<img width="1600" height="1006" alt="image" src="https://github.com/user-attachments/assets/b72f8383-7774-4666-823e-81c864c84c9e" />
+<img width="1600" height="1006" alt="image" src="https://github.com/user-attachments/assets/060dc9d5-5d63-46e3-99f1-c87ad3e5f2d3" />
+
 
 ________________________________________
 # Procedure
@@ -87,10 +88,11 @@ ________________________________________
 •	MOTD banner display<br>
 •	Password prompts<br>
 •	Saved configuration in NVRAM and flash<br>
-<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/75cb4637-d2bd-4417-abd2-7872e48290d8" />
-<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/d2fcc222-951f-40f6-ab5c-6b548b775426" />
-<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/595954ed-47bb-4e4b-b91e-49622127c981" />
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/7facf802-0096-42db-8591-d341c8597c04" />
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/09e47af7-337d-45fb-8aa0-41438efde98f" />
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/651027b1-962a-4a96-bfd3-8f522de523d6" />
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/4acfb7bb-7ab0-4deb-940a-c39df0952253" />
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/06e44911-88bd-400a-b497-56046280da53" />
+
 
 
 ________________________________________
